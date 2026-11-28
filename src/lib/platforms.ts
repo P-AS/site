@@ -63,7 +63,7 @@ export const PLATFORMS: readonly PlatformInfo[] = [
       icon: 'linux',
       arches: [
          ['x86_64', 'ready'],
-         ['arm64', 'planned'],
+         ['arm64', 'wip'],
       ],
    },
    {
